@@ -1,0 +1,25 @@
+{
+  "name": "exposure-check",
+  "displayName": "Exposure Check",
+  "version": "0.1.0",
+  "description": "A guided internet exposure check from MyPrivacyTOOL: what data brokers, public records, social accounts, forgotten accounts, breaches and browser signals may show \u2014 what it means and what to do first.",
+  "author": {
+    "name": "MyPrivacyTOOL",
+    "url": "https://www.myprivacytool.io"
+  },
+  "homepage": "https://www.myprivacytool.io/am-i-exposed",
+  "repository": "https://github.com/krispyking/myprivacytool-exposure-check",
+  "license": "MIT",
+  "keywords": [
+    "privacy",
+    "exposure check",
+    "data brokers",
+    "opt-out",
+    "digital footprint"
+  ],
+  "privacyPolicyUrl": "https://www.myprivacytool.io/privacy",
+  "termsOfServiceUrl": "https://www.myprivacytool.io/terms",
+  "supportUrl": "https://www.myprivacytool.io/contact",
+  "documentationUrl": "https://github.com/krispyking/myprivacytool-exposure-check",
+  "icon": "./.claude-plugin/icon.png"
+}
